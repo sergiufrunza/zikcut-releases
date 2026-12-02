@@ -20,7 +20,7 @@ Not sure which Mac you have? Apple menu → About This Mac: "Chip Apple M…" me
 
 ## First launch
 
-- **Mac:** open the .dmg and drag ZikCut to Applications. The first time, right-click ZikCut → **Open** → **Open** (the app is not signed by Apple yet).
+- **Mac:** open the .dmg and drag ZikCut to Applications. The first time, macOS says it could not verify ZikCut (the app is not signed by Apple yet): click **Done**, then open **System Settings → Privacy & Security**, scroll down to “ZikCut was blocked” and click **Open Anyway**, then **Open Anyway** again and enter your password. After that it opens normally.
 - **Windows:** run the installer. If SmartScreen shows "Windows protected your PC", click **More info** → **Run anyway**.
 
 To uninstall: on Mac, Help → Uninstall ZikCut; on Windows, Settings → Apps → ZikCut → Uninstall.
@@ -44,7 +44,7 @@ ZikCut runs FFmpeg as a separate program (`bin/ffmpeg` inside the app) to cut, e
 | Build | Version | Built by | Source code |
 |---|---|---|---|
 | Mac Intel | 9.1 | [Martin Riedl](https://ffmpeg.martin-riedl.de/) | [ffmpeg-9.1.tar.xz](https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz), build scripts at [ffmpeg.martin-riedl.de](https://ffmpeg.martin-riedl.de/) |
-| Mac Apple Silicon | 9.0.2 | [Martin Riedl](https://ffmpeg.martin-riedl.de/) | [ffmpeg-9.0.2.tar.xz](https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz), build scripts at [ffmpeg.martin-riedl.de](https://ffmpeg.martin-riedl.de/) |
+| Mac Apple Silicon | 9.1 | [Martin Riedl](https://ffmpeg.martin-riedl.de/) | [ffmpeg-9.1.tar.xz](https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz), build scripts at [ffmpeg.martin-riedl.de](https://ffmpeg.martin-riedl.de/) |
 | Windows | 9.1 (essentials) | [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) | [ffmpeg-9.1.tar.xz](https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz), build at [GyanD/codexffmpeg 9.1](https://github.com/GyanD/codexffmpeg/releases/tag/9.1) |
 
 Each build's exact configuration is printed by `ffmpeg -version`. FFmpeg is a trademark of Fabrice Bellard. If any of these links stop working, open an issue in this repository and the corresponding source will be provided.
