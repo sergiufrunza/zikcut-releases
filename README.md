@@ -1,6 +1,8 @@
 # ZikCut
 
-A desktop app that turns long videos into short vertical clips with subtitles, and sends the ones you choose to your TikTok drafts or your YouTube channel.
+A desktop app that turns long videos into short vertical clips with subtitles, and sends the ones you choose to your TikTok drafts, your YouTube channel or a Telegram chat through your own bot.
+
+The app speaks English, Romanian and Russian: pick the language from the language button on the right of the top bar. Its built-in guide is in all three.
 
 Website: https://zikcut.sergiu-frunza-com.workers.dev/
 
